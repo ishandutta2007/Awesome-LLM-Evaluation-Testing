@@ -146,6 +146,9 @@ If you are comparing **LLM evaluation tools**, **LLM testing frameworks**, **RAG
 - 🧰 **[Vectara HHEM-2.1](https://huggingface.co/vectara/hallucination_evaluation_model)** [![HHEM on Hugging Face](https://img.shields.io/huggingface/stars/vectara/hallucination_evaluation_model?style=social&color=white)](https://huggingface.co/vectara/hallucination_evaluation_model)
   Open-weights cross-encoder hallucination detection model for RAG groundedness (hosted on Hugging Face, so the badge shows Hugging Face likes rather than GitHub_Stars) .
 
+- 🧰 **[agentstats](https://github.com/RishabhPande/agentstats)** [![agentstats stars](https://img.shields.io/github/stars/RishabhPande/agentstats?style=social&color=white)](https://github.com/RishabhPande/agentstats/stargazers)
+  Open-source Python analysis of repeated agent-benchmark outcomes with run-aware tests, Holm-corrected comparisons and uncertainty tiers; it does not execute agents.
+
 🧩 **Frameworks for building custom systems**: Combine **Promptfoo** for CI/CD prompt regression testing, **DeepEval** for unit-style assertions, **Ragas** for RAG-specific metrics, and **TruLens** for OpenTelemetry-based tracing. For agent evaluation, layer in **Agentevals** for trajectory matching and **Vectory** for release gating. For self-hosted observability, pair with **Langfuse** or **Arize Phoenix**.
 
 ## Frequently Asked Questions
